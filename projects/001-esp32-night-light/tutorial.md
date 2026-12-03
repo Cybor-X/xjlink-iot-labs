@@ -162,9 +162,9 @@ finally:
 
 ## 配套资料与技术支持
 
-访问 [XJLink 配套教程页](https://xjlink.top/zh/notes/iot-cmx62srnj000btccmz0gpsfyt)，查看接线说明、完整代码与校准步骤。源码及后续更新统一保存在我们的 GitHub 仓库。
+本页提供完整的接线说明、程序代码与校准步骤。源码及后续更新统一保存在我们的 GitHub 仓库。
 
-项目复现问题可在仓库 Issues 交流；需要嵌入式开发、设备联调或项目支持，可通过官网「联系我们」或 support@xjlink.top 联系芯界智控。
+项目复现问题可在仓库 Issues 交流；需要嵌入式开发、设备联调或项目支持，可通过[联系我们](https://xjlink.top/zh/contact)或 [support@xjlink.top](mailto:support@xjlink.top) 联系芯界智控。
 
 ---
 
