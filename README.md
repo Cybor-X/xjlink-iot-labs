@@ -11,8 +11,9 @@
 | --- | --- | --- | --- |
 | 01 | [更稳的光控夜灯](projects/001-esp32-night-light/) | 经典 ESP32 + MicroPython | 平滑采样、双阈值迟滞、独立校准 |
 | 02 | [旋钮一转，亮度随心：ESP32 无级调光实战](projects/002-dimmer-led-using-potentiometer/) | ESP32 | [教程](projects/002-dimmer-led-using-potentiometer/tutorial.md) · [源码](projects/002-dimmer-led-using-potentiometer/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62su7y0011tccmt57j9fjm) |
+| 03 | [把温湿度放进浏览器：ESP32 小型环境看板](projects/003-dht11-temperature-humidity-web-server/) | ESP32 | [教程](projects/003-dht11-temperature-humidity-web-server/tutorial.md) · [源码](projects/003-dht11-temperature-humidity-web-server/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62su0z000ztccmy9lszyl8) |
 
-已同步 2 个项目，点击项目名称或资料链接查看。
+已同步 3 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
