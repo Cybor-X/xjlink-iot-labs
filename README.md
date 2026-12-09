@@ -15,8 +15,9 @@
 | 04 | [七段灯怎样拼出数字：Pico 数码管入门](projects/004-1-digit-seven-segment-display/) | Raspberry Pi Pico 2 W | [教程](projects/004-1-digit-seven-segment-display/tutorial.md) · [源码](projects/004-1-digit-seven-segment-display/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62ts1g0051tccmzxrdwdw2) |
 | 05 | [不再整屏闪烁：做一台 LCD 温湿度小站](projects/005-mini-weather-station-dht11-lcd/) | ESP8266 | [教程](projects/005-mini-weather-station-dht11-lcd/tutorial.md) · [源码](projects/005-mini-weather-station-dht11-lcd/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62stuj000xtccmafl3h53k) |
 | 06 | [把三种颜色调在一起：ESP32 RGB 调色灯](projects/006-rgb-color-mixer-using-potentiometers/) | ESP32 | [教程](projects/006-rgb-color-mixer-using-potentiometers/tutorial.md) · [源码](projects/006-rgb-color-mixer-using-potentiometers/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tq79004rtccmk3txuqbp) |
+| 07 | [让数值变成一条光带：十灯电位器可视化](projects/007-potentiometer-bar-graph-display/) | ESP32 | [教程](projects/007-potentiometer-bar-graph-display/tutorial.md) · [源码](projects/007-potentiometer-bar-graph-display/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62to5d004htccmjpyyyfny) |
 
-已同步 6 个项目，点击项目名称或资料链接查看。
+已同步 7 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
