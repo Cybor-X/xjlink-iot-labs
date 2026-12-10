@@ -17,8 +17,9 @@
 | 06 | [把三种颜色调在一起：ESP32 RGB 调色灯](projects/006-rgb-color-mixer-using-potentiometers/) | ESP32 | [教程](projects/006-rgb-color-mixer-using-potentiometers/tutorial.md) · [源码](projects/006-rgb-color-mixer-using-potentiometers/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tq79004rtccmk3txuqbp) |
 | 07 | [让数值变成一条光带：十灯电位器可视化](projects/007-potentiometer-bar-graph-display/) | ESP32 | [教程](projects/007-potentiometer-bar-graph-display/tutorial.md) · [源码](projects/007-potentiometer-bar-graph-display/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62to5d004htccmjpyyyfny) |
 | 08 | [看懂 MQ-4 的变化：气体传感与蜂鸣提示](projects/008-mq4-gas-leak-detection-system/) | ESP32 | [教程](projects/008-mq4-gas-leak-detection-system/tutorial.md) · [源码](projects/008-mq4-gas-leak-detection-system/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tc5o002ztccmhj9gfnvg) |
+| 09 | [断网也能走时：DS3231 实时时钟入门](projects/009-basic-rtc-clock-serial-monitor-display/) | ESP8266 | [教程](projects/009-basic-rtc-clock-serial-monitor-display/tutorial.md) · [源码](projects/009-basic-rtc-clock-serial-monitor-display/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62sru9000dtccmo3d7zs4c) |
 
-已同步 8 个项目，点击项目名称或资料链接查看。
+已同步 9 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
