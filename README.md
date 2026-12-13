@@ -19,8 +19,9 @@
 | 08 | [看懂 MQ-4 的变化：气体传感与蜂鸣提示](projects/008-mq4-gas-leak-detection-system/) | ESP32 | [教程](projects/008-mq4-gas-leak-detection-system/tutorial.md) · [源码](projects/008-mq4-gas-leak-detection-system/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tc5o002ztccmhj9gfnvg) |
 | 09 | [断网也能走时：DS3231 实时时钟入门](projects/009-basic-rtc-clock-serial-monitor-display/) | ESP8266 | [教程](projects/009-basic-rtc-clock-serial-monitor-display/tutorial.md) · [源码](projects/009-basic-rtc-clock-serial-monitor-display/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62sru9000dtccmo3d7zs4c) |
 | 10 | [按一下只计一次：ESP8266 网页计数器](projects/010-iot-button-counter-using-esp8266-micropython/) | ESP8266 | [教程](projects/010-iot-button-counter-using-esp8266-micropython/tutorial.md) · [源码](projects/010-iot-button-counter-using-esp8266-micropython/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62t6vf002jtccm5hkzgz6c) |
+| 11 | [用八乘八像素讲故事：MAX7219 点阵动画](projects/011-micropython-based-8-8-led-matrix-animation-display-using-esp8266/) | ESP8266 | [教程](projects/011-micropython-based-8-8-led-matrix-animation-display-using-esp8266/tutorial.md) · [源码](projects/011-micropython-based-8-8-led-matrix-animation-display-using-esp8266/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tfx3003ctccmjbw94ddw) |
 
-已同步 10 个项目，点击项目名称或资料链接查看。
+已同步 11 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
