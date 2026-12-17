@@ -23,8 +23,9 @@
 | 12 | [有人经过再亮灯：Pico PIR 活动提示器](projects/012-pir-motion-detector-using-raspberry-pi-pico-2w-micropython/) | Raspberry Pi Pico 2 W | [教程](projects/012-pir-motion-detector-using-raspberry-pi-pico-2w-micropython/tutorial.md) · [源码](projects/012-pir-motion-detector-using-raspberry-pi-pico-2w-micropython/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tjl2003utccmbhxep88z) |
 | 13 | [不用 Wi-Fi 也能控灯：HC-05 串口蓝牙入门](projects/013-bluetooth-based-wireless-led-control-system/) | Raspberry Pi Pico 2 W | [教程](projects/013-bluetooth-based-wireless-led-control-system/tutorial.md) · [源码](projects/013-bluetooth-based-wireless-led-control-system/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62ssel000jtccmt4isibjr) |
 | 14 | [把舵机旋钮搬进网页：Pico W 角度控制](projects/014-pico-w-web-servo-controller/) | Raspberry Pi Pico 2 W | [教程](projects/014-pico-w-web-servo-controller/tutorial.md) · [源码](projects/014-pico-w-web-servo-controller/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tno1004ftccm3cvbhsw7) |
+| 15 | [给桌面一个小窗口：OLED 温湿度显示](projects/015-climapixel-mini-weather-display/) | ESP8266 | [教程](projects/015-climapixel-mini-weather-display/tutorial.md) · [源码](projects/015-climapixel-mini-weather-display/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62stbc000rtccmlw7jplnp) |
 
-已同步 14 个项目，点击项目名称或资料链接查看。
+已同步 15 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
