@@ -26,8 +26,9 @@
 | 15 | [给桌面一个小窗口：OLED 温湿度显示](projects/015-climapixel-mini-weather-display/) | ESP8266 | [教程](projects/015-climapixel-mini-weather-display/tutorial.md) · [源码](projects/015-climapixel-mini-weather-display/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62stbc000rtccmlw7jplnp) |
 | 16 | [四位数码管也能记账：TM1637 按键计数](projects/016-tm1637-button-press-counter-using-esp8266-micropython/) | ESP8266 | [教程](projects/016-tm1637-button-press-counter-using-esp8266-micropython/tutorial.md) · [源码](projects/016-tm1637-button-press-counter-using-esp8266-micropython/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62sx62001ptccmy4xkqqjw) |
 | 17 | [浏览器里的一个开关：Pico W 继电器控制](projects/017-iot-relay-control-web-server-raspberry-pi-pico-2w/) | Raspberry Pi Pico 2 W | [教程](projects/017-iot-relay-control-web-server-raspberry-pi-pico-2w/tutorial.md) · [源码](projects/017-iot-relay-control-web-server-raspberry-pi-pico-2w/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62t8vs002ntccm8juylca5) |
+| 18 | [手机开关到硬件输出：Blynk 继电器实战](projects/018-blynk-based-iot-relay-control-raspberry-pi-pico-2-w/) | Raspberry Pi Pico 2 W | [教程](projects/018-blynk-based-iot-relay-control-raspberry-pi-pico-2-w/tutorial.md) · [源码](projects/018-blynk-based-iot-relay-control-raspberry-pi-pico-2-w/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62ssla000ltccmoq9f65d5) |
 
-已同步 17 个项目，点击项目名称或资料链接查看。
+已同步 18 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
