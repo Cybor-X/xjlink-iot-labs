@@ -30,8 +30,9 @@
 | 19 | [让时钟自己对时：ESP8266 数码时钟](projects/019-ntp-digital-clock-using-tm1637-esp8266-micropython/) | ESP8266 | [教程](projects/019-ntp-digital-clock-using-tm1637-esp8266-micropython/tutorial.md) · [源码](projects/019-ntp-digital-clock-using-tm1637-esp8266-micropython/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62swzp001ntccmlgcdcnsw) |
 | 20 | [物体靠近就提示：红外检测与声光联动](projects/020-smart-ir-object-detection-system/) | ESP8266 | [教程](projects/020-smart-ir-object-detection-system/tutorial.md) · [源码](projects/020-smart-ir-object-detection-system/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tu2s0057tccmfaci8kb9) |
 | 21 | [从按键扫描到状态机：ESP32 密码面板](projects/021-esp32-password-lock-system/) | ESP32 | [教程](projects/021-esp32-password-lock-system/tutorial.md) · [源码](projects/021-esp32-password-lock-system/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62tkuq0041tccmfdqmqlfm) |
+| 22 | [手机一点，风扇启动：Pico W 低压风扇控制](projects/022-blynk-controlled-dc-brushless-fan/) | Raspberry Pi Pico 2 W | [教程](projects/022-blynk-controlled-dc-brushless-fan/tutorial.md) · [源码](projects/022-blynk-controlled-dc-brushless-fan/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62ssre000ntccm00nnugwq) |
 
-已同步 21 个项目，点击项目名称或资料链接查看。
+已同步 22 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
