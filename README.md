@@ -27,8 +27,9 @@
 | 16 | [四位数码管也能记账：TM1637 按键计数](projects/016-tm1637-button-press-counter-using-esp8266-micropython/) | ESP8266 | [教程](projects/016-tm1637-button-press-counter-using-esp8266-micropython/tutorial.md) · [源码](projects/016-tm1637-button-press-counter-using-esp8266-micropython/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62sx62001ptccmy4xkqqjw) |
 | 17 | [浏览器里的一个开关：Pico W 继电器控制](projects/017-iot-relay-control-web-server-raspberry-pi-pico-2w/) | Raspberry Pi Pico 2 W | [教程](projects/017-iot-relay-control-web-server-raspberry-pi-pico-2w/tutorial.md) · [源码](projects/017-iot-relay-control-web-server-raspberry-pi-pico-2w/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62t8vs002ntccm8juylca5) |
 | 18 | [手机开关到硬件输出：Blynk 继电器实战](projects/018-blynk-based-iot-relay-control-raspberry-pi-pico-2-w/) | Raspberry Pi Pico 2 W | [教程](projects/018-blynk-based-iot-relay-control-raspberry-pi-pico-2-w/tutorial.md) · [源码](projects/018-blynk-based-iot-relay-control-raspberry-pi-pico-2-w/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62ssla000ltccmoq9f65d5) |
+| 19 | [让时钟自己对时：ESP8266 数码时钟](projects/019-ntp-digital-clock-using-tm1637-esp8266-micropython/) | ESP8266 | [教程](projects/019-ntp-digital-clock-using-tm1637-esp8266-micropython/tutorial.md) · [源码](projects/019-ntp-digital-clock-using-tm1637-esp8266-micropython/code/) · [官网](https://xjlink.top/zh/notes/iot-cmx62swzp001ntccmlgcdcnsw) |
 
-已同步 18 个项目，点击项目名称或资料链接查看。
+已同步 19 个项目，点击项目名称或资料链接查看。
 <!-- studio:projects:end -->
 
 ## 从这里开始
